@@ -18,13 +18,18 @@ Local Shop Advisor
 
 
 ### Strategia di branching:
+Gitflow Workflow
 
+### Product backlog:
+[LINK](https://docs.google.com/spreadsheets/d/1sMuoLFgLgSmtULP6AxpdrclH2YbPDenj5oKhhYiH6Zk/edit?usp=sharing)
 
-### Product backlog: [LINK](https://docs.google.com/spreadsheets/d/1sMuoLFgLgSmtULP6AxpdrclH2YbPDenj5oKhhYiH6Zk/edit?usp=sharing)
-
-
-### Definition of done:
-
+### Definizione di "done":
+I task sono considerati conclusi quando:
+* I criteri della user story sono stati rispettati
+* Il codice è stato adeguatamente commentato
+* Il codice è stato testato dallo sviluppatore
+* Il codice è stato ricontrollato e testato da un altro membro del team
+* È stato effettuato il commit e il merging del codice nel branch principale
 
 # Sezione Sprint 1 
 
