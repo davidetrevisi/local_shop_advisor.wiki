@@ -1,9 +1,9 @@
 # Sezione introduttiva
 
 ### Membri del team:
-* Biffis Nicola - nicovii
-* Pavan Stefano - Stevexxop
-* Trevisi Davide - davidetrevisi
+* Biffis Nicola - @nicovii
+* Pavan Stefano - @Stevexxop
+* Trevisi Davide - @davidetrevisi
 
 ### Progetto:
 Local Shop Advisor
