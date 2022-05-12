@@ -20,7 +20,7 @@ Local Shop Advisor
 ### Strategia di branching:
 
 
-### Product backlog:
+### Product backlog: [LINK](https://docs.google.com/spreadsheets/d/1sMuoLFgLgSmtULP6AxpdrclH2YbPDenj5oKhhYiH6Zk)
 
 
 ### Definition of done:
