@@ -9,7 +9,7 @@
 Local Shop Advisor
 
 ### Link:
-* Apiary:
+* Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
 * Heroku:
 
 # Sezione generale
