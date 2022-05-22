@@ -6,7 +6,7 @@
 * Trevisi Davide (209229) - @davidetrevisi
 
 ### Idea di progetto:
-Un negozio online
+Un semplice negozio online che implementi diversi utenti con diverse funzionalità specifiche del ruolo
 
 ### Link:
 * UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
