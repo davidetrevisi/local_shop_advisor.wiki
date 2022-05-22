@@ -9,7 +9,7 @@
 Un semplice negozio online che implementi diversi utenti con diverse funzionalità specifiche del ruolo
 
 ### Link:
-* UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
+* Repository contenente la UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
 * Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
 * Heroku: Non ancora implementato
 
