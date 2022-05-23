@@ -2,7 +2,7 @@
 
 ### Membri del team:
 * Biffis Nicola (209280) - @nicovii
-* Pavan Stefano (209086) - @Stevexxop
+* Pavan Stefano (209086) - @Stevexx22
 * Trevisi Davide (209229) - @davidetrevisi
 
 ### Idea di progetto:
