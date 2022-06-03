@@ -58,3 +58,20 @@ Nei primi giorni il planning sembrava essere stato fatto correttamente perché l
 # Sezione Sprint 2
 
 ### Goal:
+
+### Sprint planning:
+
+### Test cases:
+
+### Sprint review:
+
+### Product backlog refinement: 
+
+### Sprint retrospective: 
+
+# Sezione finale
+
+### Diagrammi e note techiche:
+Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+
+### Conclusioni:
