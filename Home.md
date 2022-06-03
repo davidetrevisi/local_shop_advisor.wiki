@@ -11,7 +11,8 @@ Un semplice negozio online che implementi diversi utenti con diverse funzionalit
 ### Link:
 * Repository contenente la UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
 * Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
-* Heroku: Non ancora implementato
+* Heroku (backend): [LINK](https://local-shop-advisor.herokuapp.com/), non funziona perché il backend non presenta interfaccia grafica
+* GitHub Pages (frontend): [LINK]()
 
 # Sezione generale
 
@@ -58,20 +59,47 @@ Nei primi giorni il planning sembrava essere stato fatto correttamente perché l
 # Sezione Sprint 2
 
 ### Goal:
+L'obiettivo di questo sprint è concludere definitivamente il backend e finire l'interfaccia grafica con VueJs.
 
 ### Sprint planning:
+[LINK](https://docs.google.com/spreadsheets/d/1sMuoLFgLgSmtULP6AxpdrclH2YbPDenj5oKhhYiH6Zk/edit?usp=sharing)
+
+Data l'esperienza con il primo meeting, questo si è svolto più linearmente e velocemente del precedente. Sono stati discussi tutti i vari elementi da inserire nel backlog e in particolare su quali aree del frontend focalizzarsi maggiormente.
 
 ### Test cases:
+[LINK](https://docs.google.com/spreadsheets/d/1sMuoLFgLgSmtULP6AxpdrclH2YbPDenj5oKhhYiH6Zk/edit?usp=sharing)
+
+È stato necessario diminuire il numero di test cases dall'elenco stilato nello sprint precedente poiché durante lo sviluppo ci siamo accorti che non è stato possibile in tutti i casi implementare in Jest, oppure erano test cases legati al frontend.
 
 ### Sprint review:
+Non ci sono stati troppi rimaneggiamenti dello sprint backlog quindi abbiamo concluso di aver pianificato correttamente lo sprint. Il team concorda che qualche task poteva essere espansa (per esempio le API con una gestione più approfondita degli errori) ma per questione di tempistiche non è stato possibile.
 
-### Product backlog refinement: 
+### Product backlog refinement:
+Il team ha deciso di aggiungere la gestione degli ordini (acquisto, modifica ordini, visualizzazione ordini, visualizzazione storico ordini) all'applicazione verso metà sprint, quindi è stato necessario espandere lo sprint backlog con le informazioni richieste. Le task restanti sono state rimodulate per integrare le nuove aggiunte.
 
-### Sprint retrospective: 
+### Sprint retrospective:
+Nonostante l'aggiunta della gestione degli ordini a metà sprint abbia portato a non finire alcune task esistenti, il team è soddisfatto della pianificazione e della scelta effettuata perché gli ordini sono stati ritenuti di maggiore importanza. È stata riscontrata qualche difficoltà da parte del team nello sviluppo della UI con VueJs poiché nessuno dei componenti aveva mai fatto utilizzo di questo framework. Nonostante non fosse richiesto ai fini della valutazione del progetto, abbiamo deciso comunque di provare a sviluppare la nostra interfaccia grafica in questo modo per imparare ad usare un nuovo strumento.
 
 # Sezione finale
 
 ### Diagrammi e note techiche:
-Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+Il backend dell'applicazione è istanziato su [Heroku](https://local-shop-advisor.herokuapp.com/)(non funziona perché il backend non presenta interfaccia grafica) connesso a MongoDB su cloud. L'interfaccia grafica con VueJs è istanziata su GitHub Pages.
+
+Continuous Integration e Continuous Delivery nel backend sono gestiti tramite GitHub Actions, che testano il codice con il tool Jest e i file di test corrispondenti. Se non ci sono errori si procede al deploy su Heroku. Il frontend è manualmente istanziato (push nella repository da linea di comando).
+
+#### Stack tecnologico
+##### Librerie backend:
+* node
+* express
+* mongoose
+* multer (Gestione delle immagini)
+* jsonwebtoken
+* cookie-parser
+* cors
+* dotenv
+* jest (testing)
+* supertest (testing)
+
+**MongoDB** come database non relazionale per il backend, **VueJs** framework per il frontend
 
 ### Conclusioni:
