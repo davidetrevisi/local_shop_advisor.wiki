@@ -112,3 +112,6 @@ Continuous Integration e Continuous Delivery nel backend sono gestiti tramite Gi
 **MongoDB** come database non relazionale per il backend, **VueJs** framework per il frontend
 
 ### Conclusioni:
+
+Il progetto è stata una forte spinta verso la programmazione "aziendale" vera e propria che non avevamo mai sperimentato prima d'ora. Guardando il progetto al suo stato attuale dobbiamo dire di essere molto contenti del risultato, anche se ci sono alcune parti che potrebbero essere state sviluppate meglio o migliorate (per esempio un feedback all'utente nel frontend di ciò che si sta facendo, visto che ora come ora non ha messaggi di errore a schermo, oppure un migliore controllo degli input nei form di inserimento), ma nel complesso la maggior parte del lavoro prefissato è stata svolta.
+La linea di sviluppo agile inizialmente ci ha dato dei problemi, ma poi prendendoci la mano è come se avessimo dei compiti da portare a termine: questo può essere sia uno stimolo al lavoro che un punto critico poiché si rischia il burnout per stare al passo con il programma se non si pianifica in modo corretto. Come prima esperienza non ci siamo trovati male, e sicuramente la parte di pianificazione del lavoro ha certamente aiutato a focalizzarci sui punti veramente fondamentali del progetto.
