@@ -100,6 +100,15 @@ Continuous Integration e Continuous Delivery nel backend sono gestiti tramite Gi
 * jest (testing)
 * supertest (testing)
 
+##### Librerie frontend:
+* cors
+* vue
+* vue-router
+* vite
+* vitejs
+* vue2-google-maps
+* @fawmi/vue-google-maps
+
 **MongoDB** come database non relazionale per il backend, **VueJs** framework per il frontend
 
 ### Conclusioni:
