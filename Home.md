@@ -12,7 +12,7 @@ Un semplice negozio online che implementi diversi utenti con diverse funzionalit
 * Repository contenente la UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
 * Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
 * Heroku (backend): [LINK](https://local-shop-advisor.herokuapp.com/), non funziona perché il backend non presenta interfaccia grafica
-* GitHub Pages (frontend): [LINK]()
+* GitHub Pages (frontend): [LINK](https://davidetrevisi.github.io/local_shop_advisor_Hosting/), necessita di abilitare i cookie di terze parti nel browser
 
 # Sezione generale
 
@@ -83,9 +83,9 @@ Nonostante l'aggiunta della gestione degli ordini a metà sprint abbia portato a
 # Sezione finale
 
 ### Diagrammi e note techiche:
-Il backend dell'applicazione è istanziato su [Heroku](https://local-shop-advisor.herokuapp.com/) (non funziona perché il backend non presenta interfaccia grafica) connesso a MongoDB su cloud. L'interfaccia grafica con VueJs è istanziata su GitHub Pages.
+Il backend dell'applicazione è istanziato su [Heroku](https://local-shop-advisor.herokuapp.com/) (non funziona perché il backend non presenta interfaccia grafica) connesso a MongoDB su cloud. L'interfaccia grafica con VueJs è istanziata su [GitHub Pages](https://davidetrevisi.github.io/local_shop_advisor_Hosting/).
 
-Continuous Integration e Continuous Delivery nel backend sono gestiti tramite GitHub Actions, che testano il codice con il tool Jest e i file di test corrispondenti. Se non ci sono errori si procede al deploy su Heroku. Il frontend è manualmente istanziato (push nella repository da linea di comando).
+Continuous Integration e Continuous Delivery nel backend sono gestiti tramite GitHub Actions, che testano il codice con il tool Jest e i file di test corrispondenti. Se non ci sono errori si procede al deploy su Heroku. Il frontend è manualmente istanziato (push nella repository di hosting da linea di comando) e deployato tramite GitHub Actions nelle GitHub pages.
 
 #### Stack tecnologico
 ##### Librerie backend:
