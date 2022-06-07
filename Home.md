@@ -10,6 +10,7 @@ Un semplice negozio online che implementi diversi utenti con diverse funzionalit
 
 ### Link:
 * Repository contenente la UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
+* Repository per l'hosting del frontend: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Hosting)
 * Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
 * Heroku (backend): [LINK](https://local-shop-advisor.herokuapp.com/), non funziona perché il backend non presenta interfaccia grafica
 * GitHub Pages (frontend): [LINK](https://davidetrevisi.github.io/local_shop_advisor_Hosting/).
