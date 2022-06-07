@@ -122,6 +122,8 @@ Continuous Integration e Continuous Delivery nel backend sono gestiti tramite Gi
 * vue2-google-maps
 * @fawmi/vue-google-maps
 
+Per le Mappe di Google utilizziamo le funzioni dei moduli sopra elencati, non le chiamate dirette alle API.
+
 **MongoDB** come database non relazionale per il backend, **VueJs** framework per il frontend
 
 ### Conclusioni:
