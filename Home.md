@@ -21,7 +21,10 @@ Un semplice negozio online che implementi diversi utenti con diverse funzionalit
 * per inserire i tag basta scrivere nella casella e premere invio, per eliminarli basta cliccare sull'icona con la "x".
 * il sito non supporta la verifica di tutti i parametri inseriti, cercare di essere coerenti al contenuto (es. un numero di telefono non ha lettere).
 * se ci fossero problemi vi abbiamo dato accesso al backend e al database in cloud.
-**CREDENZIALI**: Cliente (email: cliente, pw: cliente), Venditore (email: venditore, pw: venditore), Admin (email: admin, pw: admin). L'account Admin serve sostanzialmente per chiamare le API della gestione degli account, visto che non ha le funzionalità implementate nel frontend.
+
+**CREDENZIALI**:
+
+Cliente (email: cliente, pw: cliente), Venditore (email: venditore, pw: venditore), Admin (email: admin, pw: admin). L'account Admin serve sostanzialmente per chiamare le API della gestione degli account, visto che non ha le funzionalità implementate nel frontend.
 
 # Sezione generale
 
