@@ -12,7 +12,14 @@ Un semplice negozio online che implementi diversi utenti con diverse funzionalit
 * Repository contenente la UI con VueJs: [LINK](https://github.com/davidetrevisi/local_shop_advisor_Vue)
 * Apiary: [LINK](https://localshopadvisor.docs.apiary.io)
 * Heroku (backend): [LINK](https://local-shop-advisor.herokuapp.com/), non funziona perché il backend non presenta interfaccia grafica
-* GitHub Pages (frontend): [LINK](https://davidetrevisi.github.io/local_shop_advisor_Hosting/), necessita di abilitare i cookie di terze parti nel browser
+* GitHub Pages (frontend): [LINK](https://davidetrevisi.github.io/local_shop_advisor_Hosting/). 
+**NOTE**: necessita di avere abilitati i cookie di terze parti nel browser. 
+Il backend su heroku dopo un certo periodo di tempo in cui non ci sono chiamate si spegne. Quando si accede nuovamente al sito e si chiamano le api il backend si risveglia con la condizione iniziale, ovvero senza le immagini salvate. Non siamo riusciti ad ovviare a questa cosa, per questo motivo non ci saranno prodotti e negozi già presenti.
+Il sito supporta l'inserimento di immagini multiple (max 6) di tipo .png, .jpeg, .jpg.
+Per inserire i tag basta scrivere nella casella e premere invio, per eliminarli basta cliccare sull'icona con la "x".
+Il sito non supporta la verifica di tutti i parametri inseriti, cercare di essere coerenti al contenuto (es. un numero di telefono non ha lettere).
+Se ci fossero problemi vi abbiamo dato accesso al backend e al database in cloud.
+**CREDENZIALI**: Cliente (email: cliente, pw: cliente), Venditore (email: venditore, pw: venditore), Admin (email: admin, pw: admin). L'account Admin serve sostanzialmente per chiamare le API della gestione degli account, visto che non ha le funzionalità implementate nel frontend.
 
 # Sezione generale
 
